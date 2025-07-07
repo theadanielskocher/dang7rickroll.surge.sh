@@ -2,7 +2,7 @@
     <div class="hero">
       <div class="hero-body">
         <div class="container">
-          <h1 class="title">Posts</h1>
+          <h1 class="title">ABC</h1>
           <h2 class="subtitle">
             {{ subtitle }}
           </h2>

@@ -1,11 +1,8 @@
 ---
-head:
-  - - link
-    - rel: stylesheet
-      href: https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.5.1/katex.min.css
+title: Tổ hợp
+date: 2023-09-21
+comments: true
 ---
-
-# Tổ hợp
 
 Xin chào các bạn. Vì hôm nay chán quá nên mình quyết định sẽ viết blog.
 

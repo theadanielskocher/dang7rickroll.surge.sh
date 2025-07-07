@@ -7,9 +7,10 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Posts', link: '/posts/'},
-      { text: 'About', link: '/about'}
+      { text: 'Posts', link: '/posts' },
+ //     { text: 'Posts', link: '/posts/'},
+      { text: 'About', link: '/about'},
+      { text: 'Markdown Editor', link: 'https://dbrr-markdown-editor.surge.sh/'},
     ],
 
     aside: 'left',
@@ -27,9 +28,22 @@ export default defineConfig({
       message: 'Powered by Vitepress & Surge.',
       copyright: 'Developed by Nguyen Dinh Hai Dang'
     },
+
+    logo: '/dbrrlogo.svg',
   },
 
   markdown: {
     math : true
   },
+
+  transformPageData(pageData) {
+    const { frontmatter, relativePath } = pageData
+
+    if (!frontmatter.date) {
+      // Dùng ngày hiện tại nếu chưa có
+      frontmatter.date = new Date().toISOString().split('T')[0]
+    }
+
+    return pageData
+  }
 })

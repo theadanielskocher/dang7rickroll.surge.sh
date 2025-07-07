@@ -1,18 +1,7 @@
-<template>
-    <a :href="href">
-      <div class="card">
-        <div class="flex">
-          <div class="details">
-            <h2 class="title">{{ title }}</h2>
-            <div class="author">
-              <div>
-                <p class="date">{{ date }}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </a>
+<template> 
+        <p style="text-align:left; font-size: 18px; line-height: 3.0;"><a :href="href">{{ title }}</a>
+          <span style="float:right; font-size:15px; color: #808080;">{{ date }}</span>
+        </p>
   </template>
   
   <script>
@@ -21,10 +10,6 @@
       title: {
         type: String,
         required: true,
-      },
-      excerpt: {
-        type: String,
-        required: false,
       },
       date: {
         type: String,
@@ -47,33 +32,6 @@
   </script>
   
   <style scoped>
-
-  .card {
-    border-radius: 8pt;
-    /* border-style: solid; */
-    border-color: black;
-    border-width: 1px;
-    margin-bottom: 1.5rem;
-    overflow: hidden;
-    width: 100%;
-    transition: all .1s ease-in-out;
-    --c: #4362ee;
-    --b: 3px;  
-    --g: 5px;   
-    
-  }
-  
-  /* .card:hover {
-    box-shadow: 0 5px 65px 0px #eee;
-  } */
-
-  
-  
-  
-  .flex {
-    display: flex;
-  }
-  
   .media {
     width: 45%;
     height: 100%;
@@ -87,8 +45,6 @@
   
   .title {
     border-top: none;
-    margin-top: 0;
-    margin-right: 10px;
     font-size: 18px;
   }
   

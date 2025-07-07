@@ -1,11 +1,8 @@
 ---
-head:
-  - - link
-    - rel: stylesheet
-      href: https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.5.1/katex.min.css
+title: Gray code
+date: 2024-09-23
+comments: true
 ---
-
-# Gray Code
 
 Nguồn: [CP-ALGORITHMS](https://cp-algorithms.com/algebra/gray-code.html)
 

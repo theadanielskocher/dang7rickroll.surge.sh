@@ -1,11 +1,8 @@
 ---
-head:
-  - - link
-    - rel: stylesheet
-      href: https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.5.1/katex.min.css
+title: Sửa đề minh hoạ 2025 môn Tin học
+date: 2024-01-15
+comments: true
 ---
-
-# Sửa đề minh hoạ 2025 môn Tin học
 
 ## Giới thiệu
 Hôm 29/12 vừa rồi, Bộ Giáo dục và Đào tạo đã công bố cấu trúc đề thi tốt nghiệp THPT năm 2025 cho các môn dành cho học sinh 2007, là lứa đầu tiên tốt nghiệp THPT theo chương trình 2018.
