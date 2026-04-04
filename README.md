@@ -1,1 +1,1 @@
-dang7rickroll's blog. Powered by [VITEPRESS](vitepress.dev).
+dang7rickroll's blog. Powered by [VITEPRESS](https://vitepress.dev).
