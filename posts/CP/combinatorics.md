@@ -1,6 +1,7 @@
 ---
 title: Tổ hợp
 date: 2023-09-21
+tags: ["CP"]
 comments: true
 ---
 

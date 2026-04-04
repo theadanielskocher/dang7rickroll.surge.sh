@@ -1,6 +1,7 @@
 ---
 title: Gray code
 date: 2024-09-23
+tags: ["CP"]
 comments: true
 ---
 

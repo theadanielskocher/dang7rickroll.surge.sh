@@ -26,6 +26,24 @@ import { computed } from 'vue'
 const Layout = DefaultTheme.Layout
 const { frontmatter } = useData()
 
+import { watch } from 'vue'
+
+const { isDark } = useData()
+
+// Theo dõi sự thay đổi của isDark
+watch(isDark, (dark) => {
+  const theme = dark ? 'dark' : 'light'
+  
+  // Tìm iframe của Giscus và gửi lệnh đổi theme
+  const iframe = document.querySelector('iframe.giscus-frame')
+  if (iframe) {
+    iframe.contentWindow.postMessage(
+      { giscus: { setConfig: { theme } } },
+      'https://giscus.app'
+    )
+  }
+})
+
 function formatDate(dateStr) {
   const date = new Date(dateStr)
   return date.toLocaleDateString('vi-VN', {

@@ -7,10 +7,9 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Posts', link: '/posts' },
- //     { text: 'Posts', link: '/posts/'},
+      { text: 'Home', link: '/' },
       { text: 'About', link: '/about'},
-      { text: 'Markdown Editor', link: 'https://dbrr-markdown-editor.surge.sh/'},
+      { text: 'Markdown Editor', link: 'https://dbrr-markdown-editor.surge.sh/'}
     ],
 
     aside: 'left',
@@ -29,7 +28,6 @@ export default defineConfig({
       copyright: 'Developed by Nguyen Dinh Hai Dang'
     },
 
-    logo: '/dbrrlogo.svg',
   },
 
   markdown: {
