@@ -9,7 +9,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'About', link: '/about'},
-      { text: 'Markdown Editor', link: 'https://dbrr-markdown-editor.surge.sh/'}
+      { text: 'Demo', link: '/game'}
     ],
 
     aside: 'left',

@@ -10,7 +10,7 @@ export default createContentLoader('posts/**/*.md', {
       .map(({ url, frontmatter }) => ({
         title: frontmatter.title,
         href: url,
-        excerpt: frontmatter.excerpt || "Chưa có tóm tắt cho bài viết này.",
+        excerpt: frontmatter.excerpt || frontmatter.title,
         date: formatDate(frontmatter.date),
         rawDate: frontmatter.date,
         image: frontmatter.image,
@@ -21,12 +21,18 @@ export default createContentLoader('posts/**/*.md', {
 })
 
 function formatDate(raw) {
-  const date = new Date(raw)
-  if (isNaN(date.getTime())) return 'Ngày chưa xác định'
-  
-  return date.toLocaleDateString('vi-VN', {
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit'
-  })
+      let date;
+      if (!raw) {
+        date = new Date();
+      } else {
+        date = new Date(raw);
+      }
+      
+      if (isNaN(date.getTime())) return 'Ngày chưa xác định';
+      
+      return date.toLocaleDateString('vi-VN', {
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+  });
 }

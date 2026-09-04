@@ -22,6 +22,7 @@ import DefaultTheme from 'vitepress/theme'
 import { useData } from 'vitepress'
 import Giscus from './components/Giscus.vue'
 import { computed } from 'vue'
+import { nextTick, provide } from 'vue'
 
 const Layout = DefaultTheme.Layout
 const { frontmatter } = useData()
@@ -60,6 +61,7 @@ const isNew = computed(() => {
   const diffInDays = (now - postDate) / (1000 * 60 * 60 * 24)
   return diffInDays <= 7
 })
+
 </script>
 
 <style scoped>

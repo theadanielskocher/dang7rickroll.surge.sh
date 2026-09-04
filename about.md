@@ -7,7 +7,7 @@ comments: false
 
 ## Thông tin cá nhân
 
-Mình là Đăng, sinh viên trường đại học bách khoa - đại học Đà Nẵng.
+Mình là Đăng, sinh viên Trường Đại học Bách khoa - Đại học Đà Nẵng.
 
 ## Về blog này
 
@@ -17,8 +17,7 @@ Lâu lâu mình có vài thứ muốn lưu lại để làm tư liệu sau này,
 - Chủ sở hữu Vitepress.
 
 ## Liên hệ
-Mọi thắc mắc & yêu cầu xin liên hệ:
-- https://www.facebook.com/godnient/
+Mọi thắc mắc & yêu cầu xin liên hệ: [Facebook cá nhân](https://www.facebook.com/godnient/)
 
 ## Mã nguồn
 Các bạn có thể tham khảo mã nguồn của blog này tại [đây](https://github.com/theadanielskocher/dang7rickroll.surge.sh).
